@@ -11,7 +11,7 @@
    4. CONTRIBUTING.md pede que mudanças venham com documentação, porque "many contributors come and go", e diz que contribuições à documentação são bem-vindas.
    5. A discussão #5181 (set/2023) relata a dificuldade de quem chega ao projeto sem um ponto único de referência.
    
-**Solução proposta:** Criar development/documentation/PenThickness_Readme.md com a descrição do fluxo em 7 passos, citando funções e arquivos; os 5 diagramas; tabela dos valores de espessura padrão (conferidos em ToolHandler::initTools); tabela "conceito -> arquivo"; nota de simplificações dos diagramas.
+**Solução proposta:** Criar `development/documentation/pen-thickness/README-PenThickness.md` com a descrição do fluxo, citando funções e arquivos; os 5 diagramas; tabela dos valores de espessura padrão (conferidos em `ToolHandler::initTools`); tabela "conceito -> arquivo"; nota de simplificações dos diagramas.
 
 **Benefício esperado:** Reduz o tempo para localizar onde mexer em tudo que envolve tamanho de ferramenta, mostra o padrão de ação do GTK usado em outras ferramentas (cor, preenchimento) e registra o conhecimento fora da cabeça dos mantenedores.
 
@@ -21,11 +21,11 @@
 
 **O que será desenvolvido**
 
-   1. README-PenThickness.md com a descrição do fluxo, a tabela de valores e a tabela de arquivos.
-   2. Pasta development/documentation/pen-thickness/ com os 5 .puml e as imagens exportadas (.png).
+   1. `README-PenThickness.md` com a descrição do fluxo, a tabela de valores e a tabela de arquivos.
+   2. Pasta `development/documentation/pen-thickness/` com os 5 .puml e as imagens exportadas (.png).
 
 **Valor entregue:** Um mapa conferido do fluxo "clicar na espessura -> traço desenhado", que um novo contribuidor consegue seguir abrindo os arquivos citados.
 
-**Justificativa:** Os diagramas cobrem esta funcionalidade, então anexá-los é o menor caminho para entregar valor sem mudar comportamento. Como só há documentação, não há risco de regressão e a revisão do colega pode ser concreta: cada linha da tabela é aberta no código.
+**Justificativa:** Os diagramas cobrem esta funcionalidade, então anexá-los é o menor caminho para entregar valor sem mudar comportamento.
 
 **Análise de impacto:** A documentação será a principal parte do código afetada, havendo novo `README-PenThickness.md` e nova pasta `pen-thickness/`.

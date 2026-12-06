@@ -45,32 +45,6 @@ Algumas das funcionalidades presentes no software são:
 
 •	Estabilização de traço para uma escrita ou desenho mais fluido
 
-•	Ferramenta de texto para adicionar conteúdo com diferentes fontes, cores e tamanhos
-
-•	Suporte aprimorado para a inserção de imagens
-
-•	Borracha com múltiplas configurações
-
-•	Suporte a LaTeX (requer uma instalação funcional de LaTeX), incluindo modelos personalizáveis ​​e um editor com redimensionamento e destaque de sintaxe
-
-•	Barra lateral com pré-visualização de páginas, recursos avançados de organização, marcadores de PDF e camadas (que podem ser ocultadas ou editadas individualmente)
-
-•	Possibilidade de atribuir diferentes ferramentas, cores, etc., aos botões da caneta ou do mouse
-
-•	Barra de ferramentas personalizável com diversas configurações (por exemplo, otimizada para orientações retrato ou paisagem)
-
-•	Suporte a paletas de cores personalizadas no formato .gpl
-
-•	Definição de modelos (templates) de página
-
-•	Ferramentas para relato de erros, salvamento automático e backup automático
-
-•	Gravação e reprodução de áudio sincronizadas com anotações feitas à mão
-
-•	Suporte a múltiplos idiomas (mais de 20 idiomas disponíveis)
-
-•	Suporte a plugins via scripts em Lua
-
 ## Tecnologias utilizadas
 O Xournal++ é desenvolvido em C++ (C++17), com interface em GTK3 (Cairo/Pango), e usa Poppler para renderizar PDFs, GtkSourceView no editor LaTeX e Lua para plugins. O build é feito com CMake. O projeto usa GitHub com CI, clang-format para padronização de código e Crowdin para traduções, e é distribuído para Linux, macOS e Windows (Flatpak, Snap, AppImage, .deb).
 	
