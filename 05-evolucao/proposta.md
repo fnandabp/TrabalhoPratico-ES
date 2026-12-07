@@ -5,11 +5,11 @@
 **Usuário afetado:** Quem quer contribuir com o projeto e que precisa descobrir sozinho por onde o fluxo passa, por exemplo para corrigir um bug de espessura ou adicionar um nível de espessura.
 
 **Evidências:**
-   1. development/README tem uma única frase que manda para a wiki do projeto.
-   2. development/documentation/ contém só documentos de funcionalidades específicas. Isso já mostra o padrão aceito: um Markdown por funcionalidade, com imagens. Não há documento sobre espessura nem de arquitetura.
+   1. `development/README` tem uma única frase que manda para a wiki do projeto.
+   2. `development/documentation/` contém só documentos de funcionalidades específicas. Isso já mostra o padrão aceito: um Markdown por funcionalidade, com imagens. Não há documento sobre espessura nem de arquitetura.
    3. Busca por "uml", "architecture", "plantuml" e "mermaid" nos .md/README/.txt do repositório não retorna documentação de arquitetura.
-   4. CONTRIBUTING.md pede que mudanças venham com documentação, porque "many contributors come and go", e diz que contribuições à documentação são bem-vindas.
-   5. A discussão #5181 (set/2023) relata a dificuldade de quem chega ao projeto sem um ponto único de referência.
+   4. `CONTRIBUTING.md` pede que mudanças venham com documentação, porque "many contributors come and go", e diz que contribuições à documentação são bem-vindas.
+   5. A discussão `#5181 (set/2023)` relata a dificuldade de quem chega ao projeto sem um ponto único de referência.
    
 **Solução proposta:** Criar `development/documentation/pen-thickness/README-PenThickness.md` com a descrição do fluxo, citando funções e arquivos; os 5 diagramas; tabela dos valores de espessura padrão (conferidos em `ToolHandler::initTools`); tabela "conceito -> arquivo"; nota de simplificações dos diagramas.
 
