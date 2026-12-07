@@ -11,7 +11,7 @@
    4. `CONTRIBUTING.md` pede que mudanças venham com documentação, porque "many contributors come and go", e diz que contribuições à documentação são bem-vindas.
    5. A discussão `#5181 (set/2023)` relata a dificuldade de quem chega ao projeto sem um ponto único de referência.
    
-**Solução proposta:** Criar `development/documentation/pen-thickness/README-PenThickness.md` com a descrição do fluxo, citando funções e arquivos; os 5 diagramas; tabela dos valores de espessura padrão (conferidos em `ToolHandler::initTools`); tabela "conceito -> arquivo"; nota de simplificações dos diagramas.
+**Solução proposta:** Criar `development/documentation/pen-thickness/README-PenThickness.md` com a descrição do fluxo, citando funções e arquivos; os 5 diagramas; tabela dos valores de espessura padrão; tabela "conceito -> arquivo"; nota de simplificações dos diagramas.
 
 **Benefício esperado:** Reduz o tempo para localizar onde mexer em tudo que envolve tamanho de ferramenta, mostra o padrão de ação do GTK usado em outras ferramentas (cor, preenchimento) e registra o conhecimento fora da cabeça dos mantenedores.
 
