@@ -4,7 +4,7 @@ A produção dos diagramas partiu do mapeamento de uma das funcionalidades do so
 
 ## 1. Diagrama de Classes
 
-<img width="344" height="673" alt="image" src="https://github.com/user-attachments/assets/824f215d-4f39-4d73-bd29-a42da69de944" />
+![Diagrama de Classes do fluxo de espessura da caneta](ClassDiagram.png)
 
 O diagrama mostra as 7 classes do caminho principal da mudança de espessura e suas dependências. O texto entre <<...>> é a pasta onde a classe fica em `src/core/`: `gui`, `actions`, `control`, `tools` e `model`. O fluxo segue por duas cadeias que se encontram no `ToolHandler`:
 
@@ -16,7 +16,7 @@ O nível é escrito e lido no `ToolHandler`, então o `Control` e o `StrokeHandl
 
 ## 2. Diagrama de Sequência
 
-<img width="643" height="424" alt="image" src="https://github.com/user-attachments/assets/25826171-1d4a-4c18-bfef-35deaf92afc7" />
+![Diagrama de Sequência do fluxo de espessura da caneta](SequenceDiagram.png)
 
 O fluxo é composto de duas fases:
 
@@ -26,7 +26,7 @@ O fluxo é composto de duas fases:
 
 ## 3. Diagrama de Pacotes
 
-<img width="670" height="539" alt="image" src="https://github.com/user-attachments/assets/a8496997-eeae-4016-b8f1-86727a45cbbd" />
+![Diagrama de Pacotes do fluxo de espessura da caneta](PackageDiagram.png)
 
 Existem cinco pacotes principais encarregados de responsabilidades diferentes no fluxo, são eles:
   1. `control`: Coordena operações e comportamentos do programa, possuindo as subpastas `actions` (ações que podem ser executadas pelo usuário) `tools` (ferramentas de desenho e suas configurações) e `settings`	(gerencia configurações, como o tamanho da ferramenta).
@@ -37,7 +37,7 @@ Existem cinco pacotes principais encarregados de responsabilidades diferentes no
 
 ## 4. Diagrama de Atividades
 
-<img width="670" height="679" alt="image" src="https://github.com/user-attachments/assets/f21d23b0-2205-4cb4-8dc8-7d276b3b1417" />
+![Diagrama de Atividades do fluxo de espessura da caneta](ActivityDiagram.png)
 
 As etapas, divididas em quatro raias, consistem em:
   1. O usuário escolhe a espessura;
@@ -47,7 +47,7 @@ As etapas, divididas em quatro raias, consistem em:
 
 ## 5. Diagrama de contexto
 
-<img width="670" height="406" alt="image" src="https://github.com/user-attachments/assets/9a4b6b4a-e3c2-4da9-b378-4c02ef083121" />
+![Diagrama de Contexto do fluxo de espessura da caneta](ContextDiagram.png)
 
 Mostra o Xournal++ e quem troca informação com ele nesta funcionalidade:
   - **Usuário:** escolhe o nível de espessura e vê o botão, o cursor e o traço atualizados.
