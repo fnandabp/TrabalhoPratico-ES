@@ -15,7 +15,7 @@ Investigar e compreender o Xournal++ a partir de evidências reais do projeto (c
 ## Resumo da proposta de evolução
 **Problema:** Para entender o que acontece quando o usuário clica em "Thick", é preciso seguir o código por cinco pacotes (`gui`, `control`, `model`, `undo`, `enums`) e cinco camadas de chamadas. O fluxo pode ser confuso para alguém que não possui familiaridade com o código e não há documento explicando isso.
 
-**Solução proposta:** Criar `development/documentation/pen-thickness/README-PenThickness.md` com a descrição do fluxo, citando funções e arquivos; os 5 diagramas; tabela dos valores de espessura padrão (conferidos em `ToolHandler::initTools`); tabela "conceito -> arquivo"; nota de simplificações dos diagramas.
+**Solução proposta:** Criar `development/documentation/pen-thickness/README-PenThickness.md` com a descrição do fluxo, citando funções e arquivos; os 5 diagramas; tabela dos valores de espessura padrão; tabela "conceito -> arquivo"; nota de simplificações dos diagramas.
 
 **O que foi desenvolvido:** [Pull Request #7981](https://github.com/xournalpp/xournalpp/pull/7981)
   - `README-PenThickness.md` com a descrição do fluxo, a tabela de valores e a tabela de arquivos.
