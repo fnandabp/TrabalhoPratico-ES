@@ -2,7 +2,7 @@
 
 **Questão 1: Acessibilidade e inclusão linguística**
 
-*Problema:* Se caminhos com acentos ou alfabetos não latinos falham no Windows, o software funciona pior para falantes de português, japonês, árabe etc. O projeto também mantém traduções via Crowdin (README), o que mostra preocupação com idiomas.
+*Problema:* Se caminhos com acentos ou alfabetos não latinos falham no Windows, o software funciona pior para falantes de português, japonês, árabe etc. O projeto também mantém traduções via Crowdin, o que mostra preocupação com idiomas.
 
 *Responsabilidade do engenheiro:* não tratar ASCII como padrão universal; testar com dados reais de usuários diversos; documentar limitações conhecidas.
 
