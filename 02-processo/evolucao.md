@@ -14,7 +14,7 @@ Embora sejam de autores distintos, o próprio Denis Auroux recomenda a migraçã
 
 **[Release 1.1.0](https://github.com/xournalpp/xournalpp/releases/tag/1.1.0):** O código passou a usar C++17, exigindo GCC ou Clang 5. O programa passou a seguir a especificação XDG Base Directory, mudando o local dos arquivos de configuração. A ferramenta LaTeX foi reimplementada e o carregamento de páginas ficou mais eficiente com um novo mecanismo de pré-carregamento. Por fim, foi adicionado um plugin em Lua para alternar cores.
 
-**[Release 1.2.0](https://github.com/xournalpp/xournalpp/releases/tag/v1.2.0):** O editor LaTeX foi refeito com gtksourceview (destaque de sintaxe, desfazer/refazer), a borracha foi reescrita para ser mais rápida e confiável e novas APIs de plugins foram criadas. Houve também um problema logo após o lançamento: nas builds Linux, as barras de ferramentas não apareciam por padrão, corrigido na 1.2.1.
+**[Release 1.2.0](https://github.com/xournalpp/xournalpp/releases/tag/v1.2.0):** O editor LaTeX foi refeito com gtksourceview (destaque de sintaxe, desfazer/refazer) e a borracha foi reescrita para ser mais rápida e confiável. Houve também um problema logo após o lançamento: nas builds Linux, as barras de ferramentas não apareciam por padrão, corrigido na 1.2.1.
 
 **[Release 1.3.0](https://github.com/xournalpp/xournalpp/releases/tag/v1.3.0):** A exportação passou a preservar a estrutura interna do PDF de fundo (links, comentários), quatro novos plugins passaram a vir com o app e houve grandes mudanças na interface de plugins. A série continua com patches; por exemplo, a 1.3.7 corrigiu a função Lua changeToolColor e atualizou traduções.
 
