@@ -1,7 +1,7 @@
 # Requisitos Funcionais
 ## Manipular e exportar documentos PDF
 
-**Descrição:** A aplicação deve permitir anotações feitas por cima de arquivos PDF, selecionar, copiar, interagir com links e destacar textos do arquivo, deve também ser possível exportar o documento modificado em PDF.
+**Descrição:** A aplicação deve permitir anotações feitas por cima de arquivos PDF, selecionar, copiar, interagir com links e destacar textos do arquivo.
 
 **Evidência:** A aplicação usa uma biblioteca chamada “Poppler” para renderizar PDFs. Isso está no código em `src/core/pdf/popplerapi/PopplerGlibDocument.cpp`. O carregamento do PDF de fundo de um documento é feito em `src/core/control/xojfile/LoadHandler.cpp`.
 
