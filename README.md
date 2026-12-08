@@ -22,7 +22,7 @@ Investigar e compreender o Xournal++ a partir de evidências reais do projeto (c
   - Pasta `development/documentation/pen-thickness/` com os 5 arquivos `.puml` e as imagens exportadas em `.png`.
 
 ## Conteúdo do repositório
-- [Descrição do software](01-discovery/descricao.md)
+- [Descrição do software](01-discovery/introducao.md)
 - [Personas e JTBD](01-discovery/JTBD.md)
 - [Evolução do software](02-processo/evolucao.md)
 - [Requisitos](03-requisitos/requisitos.md)
