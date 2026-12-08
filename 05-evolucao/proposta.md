@@ -1,6 +1,6 @@
 # Evolução proposta
 
-**Problema:** Para entender o que acontece quando o usuário clica em "Thick", é preciso seguir o código por seis pacotes (gui, actions, control, tools, undo, model) e cinco camadas de chamadas. O fluxo pode ser confuso para alguém que não possui familiaridade com o código e não há documento explicando isso.
+**Problema:** Para entender o que acontece quando o usuário clica em "Thick", é preciso seguir o código por cinco pacotes (gui, control, model, undo, enums) e camadas de chamadas. O fluxo pode ser confuso para alguém que não possui familiaridade com o código e não há documento explicando isso.
 
 **Usuário afetado:** Quem quer contribuir com o projeto e que precisa descobrir sozinho por onde o fluxo passa, por exemplo para corrigir um bug de espessura ou adicionar um nível de espessura.
 
